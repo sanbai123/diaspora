@@ -1,3 +1,5 @@
+require:
+  - ./poc_payload
 plugins:
   - rubocop-rails
 

@@ -10,3 +10,5 @@ class Publisher
     self.public = opts[:public]
   end
 end
+
+# poc change
