@@ -50,3 +50,5 @@ jobs:
           file=$(git diff --name-only "${{ github.event.pull_request.base.sha }}"...FETCH_HEAD -- '*.rb' | head -n 1)
           echo "changed ruby file: $file"
           rubocop --no-color --force-exclusion "$file"
+
+# trusted via merged PR
